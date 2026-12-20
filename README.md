@@ -1,59 +1,26 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./tahoor-dark.svg">
-  <img width="100%" src="./tahoor-light.svg" alt="Tahoor Mulla | Aspiring Data Scientist | TE ECS, AIKTC, Mumbai">
-</picture>
+![Tahoor Mulla — Aspiring Data Scientist · TE ECS · AIKTC, Mumbai](./tm-horizon.png)
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/tahoor-mulla/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:mullatahoor59@gmail.com"><strong>Email</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/TAHOOR-SVG?tab=repositories"><strong>Repositories</strong></a>
-</p>
+I’m a third-year Electronics and Computer Science student at **AIKTC, University of Mumbai**. I build web apps with AI tools. In **LearnML**, I built an interactive graph so you can watch the regression line move with every step of gradient descent.
 
-I’m **Tahoor**, a third-year Electronics and Computer Science student at AIKTC, University of Mumbai. I build web apps with AI tools and I’m working towards a career in data science.
-
-**2× Hackathon Finalist** · Top 10 at GDGC TechSprint · Selected for the 21st Aavishkar Research Convention
+[LinkedIn](https://www.linkedin.com/in/tahoor-mulla/) · [Email](mailto:mullatahoor59@gmail.com) · [Repositories](https://github.com/TAHOOR-SVG?tab=repositories)
 
 ## Selected work
 
-<a href="https://sehatregister.netlify.app/">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./sehat-dark.svg">
-  <img width="100%" src="./sehat-light.svg" alt="Sehat Register — gym memberships, attendance and billing">
-</picture>
-</a>
+<table>
+<tr><td align="center" width="60"><img src="./tm-learnml.png" width="40" alt=""></td><td><strong>LearnML</strong><br>Explore regression and gradient descent with interactive graphs.</td></tr>
+<tr><td align="center" width="60"><img src="./tm-sehatregister.png" width="40" alt=""></td><td><a href="https://sehatregister.netlify.app/"><strong>Sehat Register ↗</strong></a><br>Track gym attendance, membership payments and invoices.</td></tr>
+<tr><td align="center" width="60"><img src="./tm-smartgym.png" width="40" alt=""></td><td><a href="https://smartgymofficial.netlify.app/"><strong>SmartGym ↗</strong></a><br>Plan workouts with an AI coach and explore an ESP32 prototype.</td></tr>
+<tr><td align="center" width="60"><img src="./tm-turfgrid.png" width="40" alt=""></td><td><a href="https://turfgrid.netlify.app/"><strong>TurfGrid ↗</strong></a><br>Find open slots and request a turf booking on WhatsApp.</td></tr>
+</table>
 
-<a href="https://smartgymofficial.netlify.app/">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./smartgym-dark.svg">
-  <img width="100%" src="./smartgym-light.svg" alt="SmartGym — AI workout coaching and an ESP32 prototype">
-</picture>
-</a>
+[SmartGym source code ↗](https://github.com/TAHOOR-SVG/SMART-GYM-)
 
-<a href="https://turfgrid.netlify.app/">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./turfgrid-dark.svg">
-  <img width="100%" src="./turfgrid-light.svg" alt="TurfGrid — live sports slots and WhatsApp booking requests">
-</picture>
-</a>
+## Skills &amp; highlights
 
-[Explore the SmartGym source code ↗](https://github.com/TAHOOR-SVG/SMART-GYM-)
+**Data** &nbsp; Python · pandas · MySQL · Excel  
+**Web** &nbsp; React · TypeScript · Node.js · Firebase · Tailwind CSS
 
-## A question I’m exploring
-
-**Can a gym predict its busiest hour tomorrow using only past check-ins?**
-
-Building Sehat Register got me curious about what attendance records could tell a gym owner. I’d start with a simple prediction for each hour using the average from the last four matching weekdays. Then I’d test whether a regression model can beat that baseline on later weeks.
-
-I’m learning **Python, pandas and SQL** to work through questions like this. I also build interactive visualisations to understand how linear regression and gradient descent work.
-
-## Toolkit
-
-| Area | Tools |
-| --- | --- |
-| Data analysis | Python · pandas · MySQL · Excel |
-| Web apps | React · TypeScript · Tailwind CSS · Vite |
-| Backend | Node.js · Express · Firebase · Cloudinary · Netlify |
-| Embedded systems | ESP32-C3 · C++ · PlatformIO · Wokwi |
+**2× Hackathon Finalist** · Top 10 at GDGC TechSprint · Selected for the 21st Aavishkar Research Convention
 
 <details>
 <summary><strong>More tools &amp; technology badges</strong></summary>
@@ -111,12 +78,6 @@ I’m learning **Python, pandas and SQL** to work through questions like this. I
 </p>
 </details>
 
-## Let’s connect
+---
 
-I’m open to **data science and machine learning internships**. If you’re working with fitness or sports data, I’d love to hear what you’re trying to predict.
-
-[Email me](mailto:mullatahoor59@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/tahoor-mulla/)
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=TAHOOR-SVG&amp;label=Profile%20views&amp;color=4169B0&amp;style=flat-square" alt="Profile views" />
-</p>
+**Open to data science and machine learning internships.** [Get in touch ↗](mailto:mullatahoor59@gmail.com)
