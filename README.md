@@ -1,36 +1,62 @@
-<h1 align="center">Hi, I’m Tahoor Mulla 👋</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tahoor-dark.svg">
+  <img width="100%" src="assets/tahoor-light.svg" alt="Tahoor Mulla | Aspiring Data Scientist | TE ECS, AIKTC, Mumbai">
+</picture>
 
 <p align="center">
-  <strong>Aspiring Data Scientist · TE ECS · 2× Hackathon Finalist</strong><br>
-  Building web apps with AI · Exploring machine learning and automation
+  <a href="https://www.linkedin.com/in/tahoor-mulla/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:mullatahoor59@gmail.com"><strong>Email</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/TAHOOR-SVG?tab=repositories"><strong>Repositories</strong></a>
 </p>
 
-## 💫 About Me
+I’m **Tahoor**, a third-year Electronics and Computer Science student at AIKTC, University of Mumbai. I build web apps with AI tools and I’m working towards a career in data science.
 
-I’m a third-year Electronics and Computer Science student at **AIKTC, University of Mumbai**. I use AI tools to build web apps with React, Node.js and Firebase.
+**2× Hackathon Finalist** · Top 10 at GDGC TechSprint · Selected for the 21st Aavishkar Research Convention
 
-Two of my projects started with different questions about the same place. **Sehat Register** asks how a gym can keep track of members and payments. **SmartGym** asks how a machine could remember a lifter’s settings and help them through a workout.
+## Selected work
 
-Now I’m learning **Python, SQL and machine learning** to make better use of the data these apps collect. One question I’d like to explore is how accurately past check-ins can predict a gym’s busiest hours.
+<a href="https://sehatregister.netlify.app/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sehat-dark.svg">
+  <img width="100%" src="assets/sehat-light.svg" alt="Sehat Register — gym memberships, attendance and billing">
+</picture>
+</a>
 
-- 📈 **Currently learning** how to explore datasets with pandas and evaluate regression models.
-- 🏆 **Highlights** include a Top 10 finish at GDGC TechSprint and project selection for the 21st Aavishkar Research Convention.
-- 🤝 **Open to** internships in data science, machine learning and AI automation.
+<a href="https://smartgymofficial.netlify.app/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/smartgym-dark.svg">
+  <img width="100%" src="assets/smartgym-light.svg" alt="SmartGym — AI workout coaching and an ESP32 prototype">
+</picture>
+</a>
 
-## 🌐 Socials
+<a href="https://turfgrid.netlify.app/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/turfgrid-dark.svg">
+  <img width="100%" src="assets/turfgrid-light.svg" alt="TurfGrid — live sports slots and WhatsApp booking requests">
+</picture>
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tahoor-mulla/)
-[![Email](https://img.shields.io/badge/Email-B42318?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mullatahoor59@gmail.com)
+[Explore the SmartGym source code ↗](https://github.com/TAHOOR-SVG/SMART-GYM-)
 
-## 🚀 Featured Projects
+## A question I’m exploring
 
-| Project | What you can do |
+**Can a gym predict its busiest hour tomorrow using only past check-ins?**
+
+Building Sehat Register got me curious about what attendance records could tell a gym owner. I’d start with a simple prediction for each hour using the average from the last four matching weekdays. Then I’d test whether a regression model can beat that baseline on later weeks.
+
+I’m learning **Python, pandas and SQL** to work through questions like this. I also build interactive visualisations to understand how linear regression and gradient descent work.
+
+## Toolkit
+
+| Area | Tools |
 | --- | --- |
-| [**Sehat Register**](https://sehatregister.netlify.app/) | Check members in, track expenses, manage trainer pay and generate invoices. |
-| [**SmartGym**](https://smartgymofficial.netlify.app/) | Plan workouts, track personal records and chat with an AI coach. The [ESP32-C3 prototype](https://github.com/TAHOOR-SVG/SMART-GYM-) explores automated weight selection. |
-| [**TurfGrid**](https://turfgrid.netlify.app/) | Find available sports slots and request bookings over WhatsApp. Venue owners can manage pricing and schedules. |
+| Data analysis | Python · pandas · MySQL · Excel |
+| Web apps | React · TypeScript · Tailwind CSS · Vite |
+| Backend | Node.js · Express · Firebase · Cloudinary · Netlify |
+| Embedded systems | ESP32-C3 · C++ · PlatformIO · Wokwi |
 
-## 💻 Tech Stack
+<details>
+<summary><strong>More tools &amp; technology badges</strong></summary>
 
 ### Data & Analytics
 
@@ -71,7 +97,10 @@ Now I’m learning **Python, SQL and machine learning** to make better use of th
 ![Figma](https://img.shields.io/badge/Figma-242424?style=for-the-badge&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-007C89?style=for-the-badge)
 
-## 📊 GitHub Stats
+</details>
+
+<details>
+<summary><strong>GitHub stats, streak &amp; languages</strong></summary>
 
 <p align="center">
   <img width="49%" alt="Tahoor’s GitHub stats" src="https://github-readme-stats.vercel.app/api?username=TAHOOR-SVG&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true" />
@@ -80,8 +109,13 @@ Now I’m learning **Python, SQL and machine learning** to make better use of th
 <p align="center">
   <img alt="Most used languages across public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TAHOOR-SVG&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" />
 </p>
+</details>
 
----
+## Let’s connect
+
+I’m open to **data science and machine learning internships**. If you’re working with fitness or sports data, I’d love to hear what you’re trying to predict.
+
+[Email me](mailto:mullatahoor59@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/tahoor-mulla/)
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=TAHOOR-SVG&amp;label=Profile%20views&amp;color=4169B0&amp;style=flat-square" alt="Profile views" />
