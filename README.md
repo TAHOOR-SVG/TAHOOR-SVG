@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tahoor-dark.svg">
-  <img width="100%" src="assets/tahoor-light.svg" alt="Tahoor Mulla | Aspiring Data Scientist | TE ECS, AIKTC, Mumbai">
+  <source media="(prefers-color-scheme: dark)" srcset="./tahoor-dark.svg">
+  <img width="100%" src="./tahoor-light.svg" alt="Tahoor Mulla | Aspiring Data Scientist | TE ECS, AIKTC, Mumbai">
 </picture>
 
 <p align="center">
@@ -17,22 +17,22 @@ I’m **Tahoor**, a third-year Electronics and Computer Science student at AIKTC
 
 <a href="https://sehatregister.netlify.app/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sehat-dark.svg">
-  <img width="100%" src="assets/sehat-light.svg" alt="Sehat Register — gym memberships, attendance and billing">
+  <source media="(prefers-color-scheme: dark)" srcset="./sehat-dark.svg">
+  <img width="100%" src="./sehat-light.svg" alt="Sehat Register — gym memberships, attendance and billing">
 </picture>
 </a>
 
 <a href="https://smartgymofficial.netlify.app/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/smartgym-dark.svg">
-  <img width="100%" src="assets/smartgym-light.svg" alt="SmartGym — AI workout coaching and an ESP32 prototype">
+  <source media="(prefers-color-scheme: dark)" srcset="./smartgym-dark.svg">
+  <img width="100%" src="./smartgym-light.svg" alt="SmartGym — AI workout coaching and an ESP32 prototype">
 </picture>
 </a>
 
 <a href="https://turfgrid.netlify.app/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/turfgrid-dark.svg">
-  <img width="100%" src="assets/turfgrid-light.svg" alt="TurfGrid — live sports slots and WhatsApp booking requests">
+  <source media="(prefers-color-scheme: dark)" srcset="./turfgrid-dark.svg">
+  <img width="100%" src="./turfgrid-light.svg" alt="TurfGrid — live sports slots and WhatsApp booking requests">
 </picture>
 </a>
 
